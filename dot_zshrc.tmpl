@@ -86,8 +86,8 @@ source <(jj util completion zsh)
 source <(fzf --zsh)
 
 {{- if eq .chezmoi.os "linux" }}
-source /usr/share/doc/fzf/examples/key-bindings.zsh
-source /usr/share/doc/fzf/examples/completion.zsh
+source /usr/share/fzf/shell/key-bindings.zsh
+source /usr/share/fzf/shell/completion.zsh
 {{- end }}
 
 # User configuration
