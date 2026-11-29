@@ -41,3 +41,11 @@ fix.tools.prettier.patterns = ["glob:'**/*.tsx'", "glob:'**/*.ts'", "glob:'**/*.
 
 fix.tools.eslint.command = ["eslint", "--stdin", "--stdin-filename=$path"]
 fix.tools.eslint.patterns = ["glob:'**/*.tsx'", "glob:'**/*.ts'", "glob:'**/*.jsx'", "glob:'**/*.js'"]
+
+[signing]
+behavior = "drop"
+backend = "ssh"
+key = {{ .ssh_key | quote }}
+
+[revsets]
+git-sign-on-push = "~signed() & mine()"
