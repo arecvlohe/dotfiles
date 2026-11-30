@@ -1,0 +1,68 @@
+[user]
+	email = {{ .email }}
+	name = {{ .name }}
+	signingkey = ~/.ssh/id_ed25519.pub
+
+[gpg]
+	format = ssh
+
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+
+[core]
+	longpaths = true
+
+[init]
+	defaultBranch = main
+
+[branch]
+	sort = -committerdate
+
+[tag]
+	sort = version:refname
+	gpgsign = true
+
+[commit]
+	verbose = true
+	gpgsign = true
+
+[merge]
+	conflictStlye = zdiff3
+
+[rebase]
+	updateRefs = true
+
+[push]
+	default = simple
+	autoSetupRemote = true
+	followTags = true
+
+[fetch]
+	prune = true
+	pruneTags = true
+	all = true
+
+[rerere]
+	enabled = true
+	autoupdate = true
+
+[column]
+	ui = auto
+
+[interactive]
+	diffFilter = "delta --color-only"
+
+[delta]
+	navigate = true
+
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+
+[help]
+	autocorrect = prompt
